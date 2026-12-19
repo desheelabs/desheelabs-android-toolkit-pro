@@ -1,0 +1,23 @@
+<idea-plugin>
+    <id>com.desheelabs.androidtoolkit</id>
+    <name>DesheeLabs Android Toolkit Pro</name>
+    <version>0.1.0</version>
+    <vendor url="https://www.desheelabs.in/">DesheeLabs</vendor>
+    <idea-version since-build="243"/>
+    <description><![CDATA[
+    <p>Generate customizable Android development starters from a practical IDE tool window.</p>
+    <ul>
+    <li>Kotlin and Java classes, Activity and MVVM starters</li>
+    <li>Jetpack Compose screen and state, XML layouts and localized strings</li>
+    <li>Room, Retrofit, Hilt, Gradle, permissions, AdMob and Billing integration snippets</li>
+    <li>Search, live preview, clipboard, editor insertion and file export</li>
+    </ul>
+    <p>Works offline. Free, no ads, no telemetry and no account required. Templates are starting points; review and configure dependencies before use.</p>
+    <p>Open source under the MIT License. <a href="https://github.com/desheelabs/desheelabs-android-toolkit-pro">Source code</a>.</p>
+    ]]></description>
+    <change-notes><![CDATA[Initial release: searchable template catalogue, preview, editor insertion, copy and file export.]]></change-notes>
+    <depends>com.intellij.modules.platform</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="DesheeLabs Android Toolkit" anchor="right" icon="/icons/toolWindow.svg" factoryClass="com.desheelabs.androidtoolkit.ToolkitWindowFactory"/>
+    </extensions>
+</idea-plugin>
